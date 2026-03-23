@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>RINCOLL INTERNATIONAL SCHOOL</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet"> -->
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <button id="darkToggle">🌙</button>
+</head>
+
+<!-- LINKING THE JS FILE -->
+<script src="js/script.js"></script>
+
+<script>
+  window.addEventListener("scroll", function() {
+    const header = document.querySelector("header");
+    header.classList.toggle("scrolled", window.scrollY > 50);
+  });
+</script>
+
+<body>
+
+<header class="main-header">
+    <div class="logo-area">
+        <!-- Replace src later when logo is ready -->
+        <img src="images/logo.png" alt="RINCOLL International School Logo">
+        <span class="school-name">RINCOLL INTERNATIONAL SCHOOL</span>
+    </div>
+        <div class="menu-toggle" id="menu-toggle">
+    ☰
+</div>
+    <nav class="top-nav">
+        <a href="about.html">About Us </a>
+        <a href="academics.html">Academics</a>
+        <a href="admissions.html">Admissions</a>
+        <a href="#">Staff</a>
+
+        <div class="dropdown">
+            <a href="#" class="dropbtn">Parent ▾</a>
+            <div class="dropdown-content">
+                <a href="#">Parent Portal</a>
+                <a href="#">Admission Info</a>
+                <a href="#">School Policies</a>
+            </div>
+        </div>
+
+        <div class="dropdown">
+            <a href="#" class="dropbtn">Student ▾</a>
+            <div class="dropdown-content">
+                <a href="#">Student Portal</a>
+                <a href="#">Academic Calendar</a>
+                <a href="#">Clubs & Activities</a>
+            </div>
+        </div>
+
+        <a href="#">PTA</a>
+        <a href="#">Alumni</a>
+        <a href="news.html">News & Events</a>
+        <a href="#">Contact Us</a>
+        <a href="#">Gallery</a>
+        <a href="#">Blog</a>
+    </nav>
+</header>
+
+<section class="hero">
+  <div class="overlay"></div>
+
+  <div class="hero-content">
+    <h1>RINCOLL INTERNATIONAL SCHOOL</h1>
+    <p class="motto">Making Many Mighty Together</p>
+    <a href="#" class="btn">Learn More</a>
+  </div>
+</section>
+
+<section class="welcome-section">
+    <div class="welcome-container">
+        <h2>Welcome to RINCOLL International School</h2>
+         <div class="section-divider"></div>
+        <p>
+            RINCOLL International School is committed to providing a balanced,
+            high-quality education that nurtures academic excellence, character,
+            and leadership in a safe and supportive environment.
+        </p>
+    </div> 
+        <section class="welcome-section fade-in"></section>
+</section>
+
+<section class="why-section">
+    <h2>Why Choose RINCOLL</h2>
+    <div class="section-divider"></div>
+    <div class="why-grid">
+        <div class="why-box">
+            <h3>Academic Excellence</h3>
+            <p>Strong curriculum designed to inspire curiosity and achievement.</p>
+        </div>
+
+        <div class="why-box">
+            <h3>Character Development</h3>
+            <p>We instill discipline, integrity, and leadership values.</p>
+        </div>
+
+        <div class="why-box">
+            <h3>Safe Environment</h3>
+            <p>A secure and nurturing space where every child matters.</p>
+        </div>
+
+        <div class="why-box">
+            <h3>Qualified Educators</h3>
+            <p>Dedicated teachers passionate about student success.</p>
+        </div>
+    </div>
+        <section class="why-section fade-in"></section>
+</section>
+
+<section class="academics-section">
+    <h2>Our Academic Levels</h2>
+    <div class="section-divider"></div>
+    <div class="academics-grid">
+        <div class="academic-box">
+            <h3>Early Years</h3>
+            <p>Building strong foundations through guided play and exploration.</p>
+        </div>
+
+        <div class="academic-box">
+            <h3>Primary School</h3>
+            <p>Encouraging creativity, confidence, and critical thinking.</p>
+        </div>
+
+        <div class="academic-box">
+            <h3>Secondary School</h3>
+            <p>Preparing students for higher education and lifelong success.</p>
+        </div>
+    </div>
+        <section class="academics-section fade-in"></section>
+    </section>
+
+    <section class="gallery-section">
+  <h2>School Gallery</h2>
+  <div class="section-divider"></div>
+
+  <div class="gallery-grid">
+    <img src="images/school1.jpg" alt="">
+    <img src="images/school2.jpg" alt="">
+    <img src="images/school3.jpg" alt="">
+    <img src="images/school4.jpg" alt="">
+    <img src="images/school5.jpg" alt="">
+    <img src="images/school6.jpg" alt="">
+  </div>
+</section>
+
+<section class="contact-section">
+  <h2>Contact Us</h2>
+  <div class="section-divider"></div>
+
+  <form class="contact-form">
+    <form action="https://formspree.io/f/YOUR_ID" method="POST"></form>
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <textarea placeholder="Your Message" required></textarea>
+    <button type="submit" class="btn">Send Message</button>
+  </form>
+</section>
+
+<footer class="main-footer">
+    <p><strong>RINCOLL INTERNATIONAL SCHOOL</strong></p>
+    <p>52, School Road, Igwuruta-Ali, Rivers State, Nigeria</p>
+    <p>Email: rincollschool@gmail.com</p>
+    <p class="footer-motto">Making Many Mighty Together</p>
+    <p class="copyright">
+        © 2026 RINCOLL International School. All Rights Reserved.
+    </p>
+</footer>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  const faders = document.querySelectorAll(".fade-in");
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("show");
+      }
+    });
+  }, { threshold: 0.2 });
+
+  faders.forEach(el => observer.observe(el));
+
+});
+</script>
+
+<script>
+  const faders = document.querySelectorAll('.fade-in');
+
+  const appearOptions = {
+    threshold: 0.2
+  };
+
+  const appearOnScroll = new IntersectionObserver(function(entries, observer) {
+    entries.forEach(entry => {
+      if (!entry.isIntersecting) return;
+
+      entry.target.classList.add('show');
+      observer.unobserve(entry.target);
+    });
+  }, appearOptions);
+
+  faders.forEach(fader => {
+    appearOnScroll.observe(fader);
+  });
+</script>
+
+<div id="lightbox" class="lightbox">
+  <img id="lightbox-img">
+</div>
+
+<button id="topBtn">↑</button>
+
+</body>
+</html>
